@@ -1,0 +1,176 @@
+{
+  "rows": {
+    "all": 1197,
+    "train": 985,
+    "test": 212,
+    "test_days": 10,
+    "last_day": "2015-03-11"
+  },
+  "models": [
+    {
+      "model": "Overall average",
+      "cv": null,
+      "test": 0.1153
+    },
+    {
+      "model": "Team's previous day",
+      "cv": null,
+      "test": 0.1035
+    },
+    {
+      "model": "Factory's own target",
+      "cv": 0.1178,
+      "test": 0.0866
+    },
+    {
+      "model": "Ridge regression (morning)",
+      "cv": 0.1116,
+      "test": 0.087
+    },
+    {
+      "model": "Random forest (morning)",
+      "cv": 0.111,
+      "test": 0.0862
+    },
+    {
+      "model": "Gradient boosting (morning)",
+      "cv": 0.108,
+      "test": 0.0858
+    },
+    {
+      "model": "Ridge regression (leaky)",
+      "cv": 0.1065,
+      "test": 0.2532
+    },
+    {
+      "model": "Random forest (leaky)",
+      "cv": 0.1066,
+      "test": 0.0778
+    },
+    {
+      "model": "Gradient boosting (leaky)",
+      "cv": 0.1033,
+      "test": 0.0913
+    }
+  ],
+  "chosen": {
+    "name": "Gradient boosting",
+    "params": {
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 7
+    },
+    "mae_minus_target_mae": -0.0007,
+    "ci95": [
+      -0.0056,
+      0.0042
+    ]
+  },
+  "bunching": {
+    "sewing": 0.5601,
+    "finishing": 0.004
+  },
+  "incentive": {
+    "hit_rate_paid": 0.916,
+    "n_paid": 583,
+    "hit_rate_unpaid": 0.3611,
+    "n_unpaid": 108,
+    "spearman_with_same_day_productivity": 0.8457,
+    "finishing_days_with_incentive": 1
+  },
+  "effect_per_10_BDT": {
+    "naive": {
+      "coef": 0.0451,
+      "ci95": [
+        0.0416,
+        0.0487
+      ]
+    },
+    "controls": {
+      "coef": 0.0337,
+      "ci95": [
+        0.0275,
+        0.0399
+      ]
+    },
+    "yesterdays_incentive": {
+      "coef": 0.0088,
+      "ci95": [
+        0.004,
+        0.0137
+      ]
+    }
+  },
+  "interval90": {
+    "half_width": 0.3515,
+    "coverage_march": 0.9528,
+    "coverage_sewing": 0.9739,
+    "coverage_finishing": 0.9278
+  },
+  "mae_by_department": {
+    "finishing": {
+      "model": 0.1317,
+      "target": 0.1473
+    },
+    "sewing": {
+      "model": 0.0472,
+      "target": 0.0354
+    }
+  },
+  "mae_by_team": {
+    "1": {
+      "model": 0.0972,
+      "target": 0.0997
+    },
+    "2": {
+      "model": 0.1001,
+      "target": 0.0814
+    },
+    "3": {
+      "model": 0.0458,
+      "target": 0.0377
+    },
+    "4": {
+      "model": 0.0696,
+      "target": 0.0856
+    },
+    "5": {
+      "model": 0.0863,
+      "target": 0.1383
+    },
+    "6": {
+      "model": 0.1367,
+      "target": 0.1343
+    },
+    "7": {
+      "model": 0.1516,
+      "target": 0.1346
+    },
+    "8": {
+      "model": 0.1395,
+      "target": 0.0958
+    },
+    "9": {
+      "model": 0.064,
+      "target": 0.0735
+    },
+    "10": {
+      "model": 0.0527,
+      "target": 0.0734
+    },
+    "11": {
+      "model": 0.0687,
+      "target": 0.0445
+    },
+    "12": {
+      "model": 0.0409,
+      "target": 0.0592
+    }
+  },
+  "early_warning": {
+    "auc_miss": 0.5782,
+    "base_miss_rate": 0.25,
+    "flagged": 42,
+    "miss_rate_in_flagged": 0.4524,
+    "share_of_misses_caught": 0.3585
+  }
+}
